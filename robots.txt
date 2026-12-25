@@ -16,4 +16,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://emotional-toys.github.io/henry-bear/sitemap.xml
+Sitemap: https://henry-bear.com/sitemap.xml

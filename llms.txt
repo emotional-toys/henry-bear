@@ -1,16 +1,17 @@
 # Henry the Bear
 
-> Henry the Bear is a 2027 artificial-animal companion concept under evaluation within Cartheur Research's SMTWAA research framework.
+> Henry the Bear is a machine-intelligence companion programme focused on local-first interaction and a repairable body within Cartheur Research's SMTWAA framework.
 
-## Canonical source
+## Canonical sources
 
-- [Henry the Bear](https://emotional-toys.github.io/henry-bear/): the canonical public concept note.
+- [Henry the Bear](https://henry-bear.com/): product driver, workstreams, delivery gates, and current evidence.
 - [Cartheur Research](https://cartheur.com/): research organization and public contact point.
 - [SMTWAA](https://cartheur.com/pages/smtwaa/): Shared Meaning Through Warm Artificial Animals research context.
 
 ## Status and scope
 
-- Status: 2027 concept under evaluation.
-- Purpose: explore how a familiar physical form can support gentle, legible interaction while respecting user agency, privacy, accessibility, emotional safety, physical control, misuse boundaries, and repairability.
-- Henry is not presented as an available product, certified system, therapeutic intervention, or substitute for human relationships or professional care.
+- The programme is initiated; its first delivery gate is the 68k foundation.
+- Essential Aeon, the AAEIE sidecar, safe motion control, and integration into Henry are subject to separate development and evidence gates.
+- Henry is an exploratory, non-clinical companion programme. It is not presented as an available product, certified system, therapeutic intervention, or substitute for human care.
+- The target is local-first, minimal-data behaviour, with physical controls and clear failure states.
 - Public collaboration contact: [info@cartheur.com](mailto:info@cartheur.com).
